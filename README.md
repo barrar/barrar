@@ -1,12 +1,6 @@
 ### About
 
-Product oriented engineer with 15 years of experience building reliable systems that are scalable, testable,
-observable, and well documented. I optimize cloud architectures, reduce expenses, streamline CI/CD and dev
-workflows, integrate third-party platforms, and lead projects from concept to production. My approach pairs
-deep diagnostics with practical engineering to resolve root causes, reduce bottlenecks, and ensure reliability.
-When appropriate, I use AI to increase efficiency by following a proven research, plan, implement, and verify
-workflow. I strive to be a great teammate and focus on making the team stronger. I take pride in delivering
-great results.
+Product focused engineer with expertise designing, modernizing, and operating scalable web platforms, APIs, distributed services, and cloud infrastructure. Skilled at leading architecture and delivery from discovery through production, using business priorities to inform technical trade-offs. Experienced with investigating issues to resolve root causes, increase reliability, remove performance bottlenecks, and improve how teams operate.
 
 ### What I work on
 - Discovery, design, implementation, deployment, and iteration
