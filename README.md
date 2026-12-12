@@ -14,6 +14,7 @@ Product focused engineer with expertise designing, modernizing, and operating sc
 - [LinkedIn](https://www.linkedin.com/in/jeremiahb42/)
 - [Powder Meter Website](https://powdermeter.com) | [Source on GitHub](https://github.com/barrar/powder-meter)
 - [Powder Meter Android App](https://play.google.com/store/apps/details?id=com.nobrakes.android.powdermeter) | [Source on GitHub](https://github.com/barrar/powder-meter-v2)
+- [Bend Events Website](https://events.bendtrailmaps.com) | [Source on GitHub](https://github.com/barrar/bend-events)
 - [Bend Trail Maps Website](https://bendtrailmaps.com) | [Source on GitHub](https://github.com/barrar/bendtrailmaps)
 - [ARCS Board Game](https://arcs.bendtrailmaps.com) | [Source on GitHub](https://github.com/barrar/arcs-online)
 - [DynoLab Motorcycle Comparison](https://moto.bendtrailmaps.com/PcAMeK4EogHwBL8DCw) | [Source on GitHub](https://github.com/barrar/dynolab)
